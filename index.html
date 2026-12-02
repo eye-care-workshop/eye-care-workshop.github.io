@@ -263,6 +263,8 @@ footer :focus-visible{outline-color:var(--on-accent)}
 .sec.band + .sec > .wrap{border-top:0}
 .glance dd .count{color:var(--accent);font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em}
 .glance dd .count:empty{display:none}
+.org-static:hover h3{text-decoration:none}
+.org-static:hover .photo{border-color:var(--line)}
 </style>
 </head>
 <body>
@@ -529,13 +531,14 @@ footer :focus-visible{outline-color:var(--on-accent)}
 
     <div class="chairs">
       <h3 class="label">Web and publicity chair</h3>
-      <article class="org org-sm">
-        <div class="photo" data-initials="AA"><img src="img/abuamar.jpg" alt="Portrait of Anas Abuamar" width="360" height="450" loading="lazy"></div>
-        <div>
-          <p class="name">Anas Abuamar</p>
+      <div class="orgs">
+        <article class="org org-static">
+          <div class="photo" data-initials="AA"><img src="img/abuamar.jpg" alt="Portrait of Anas Abuamar" width="360" height="450" loading="lazy"></div>
+          <h3>Anas Abuamar</h3>
+          <p class="role">Web and publicity chair</p>
           <p class="inst">Colby College, USA</p>
-        </div>
-      </article>
+        </article>
+      </div>
     </div>
   </div>
 </section>
