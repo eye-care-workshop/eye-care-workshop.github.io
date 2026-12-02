@@ -195,12 +195,17 @@ footer .wrap{padding-top:clamp(3rem,7vw,4.5rem);padding-bottom:max(3.5rem,calc(e
 footer p{font-size:var(--fs-small);max-width:var(--measure)}
 footer .fname{font-family:var(--mono);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:1.125rem}
 footer .fsub{margin-top:.75rem}
-.fcols{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem}
-@media (max-width:560px){.fcols{grid-template-columns:minmax(0,1fr)}}
-.flabel{font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.6rem}
+.flabel{font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.9rem}
+.fcoloc-row{display:flex;align-items:center;gap:1.25rem}
+.fcoloc-row .logo-tile{flex:none}
+.fbottom{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;margin-top:1rem;padding-top:1.5rem;border-top:1px solid rgba(250,246,239,.3)}
+.fnav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+.fnav a{display:inline-block;padding:.5rem 0;font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+.fnav a:hover{text-decoration:underline;text-underline-offset:.25em}
+.fupdated{color:#E3E8F0}
+@media (max-width:520px){.fcoloc-row{flex-direction:column;align-items:flex-start}}
 .contacts{list-style:none;padding:0;display:grid;gap:.35rem}
 .contacts a{font-size:var(--fs-small);word-break:break-all}
-.logos{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
 .logo-tile{display:flex;align-items:center;justify-content:center;height:4.75rem;background:var(--bg);padding:.6rem .85rem;border-radius:4px}
 .logo-tile img{display:block;height:auto}
 .logo-etra{width:4.9rem}
@@ -607,18 +612,26 @@ footer :focus-visible{outline-color:var(--on-accent)}
 
 <footer>
   <div class="wrap">
-    <div>
+    <div class="fbrand">
       <p class="fname">Eye-CARE 2027</p>
       <p class="fsub">The First Workshop on Eye Tracking for Clinical Assessment, Rehabilitation, and Evaluation.</p>
     </div>
-    <div class="fcols">
-      <div>
-        <p class="flabel">Co-located with</p>
-        <div class="logos">
-          <a class="logo-tile" href="https://etra.acm.org/2027/"><img class="logo-etra" src="img/etra2027-logo.png" width="512" height="359" alt="ETRA 2027"></a>
-        </div>
-        <p><a href="https://etra.acm.org/2027/">ETRA 2027</a>, the ACM Symposium on Eye Tracking Research &amp; Applications, 7&ndash;10 June 2027, Pamplona, Spain.</p>
+    <div class="fcoloc">
+      <p class="flabel">Co-located with</p>
+      <div class="fcoloc-row">
+        <a class="logo-tile" href="https://etra.acm.org/2027/"><img class="logo-etra" src="img/etra2027-logo.png" width="512" height="359" alt="ETRA 2027"></a>
+        <p><a href="https://etra.acm.org/2027/">The ACM Symposium on Eye Tracking Research &amp; Applications</a>, 7&ndash;10 June 2027, Pamplona, Spain.</p>
       </div>
+    </div>
+    <div class="fbottom">
+      <nav class="fnav" aria-label="Footer">
+        <a href="#dates">Key dates</a>
+        <a href="#call">Call for papers</a>
+        <a href="#topics">Topics</a>
+        <a href="#organizers">Organizers</a>
+        <a href="#top">Back to top</a>
+      </nav>
+      <p class="fupdated">Last updated <time datetime="2026-12-02">2 December 2026</time></p>
     </div>
   </div>
 </footer>
