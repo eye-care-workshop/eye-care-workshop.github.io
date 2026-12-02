@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eye-CARE 2027 · Eye Tracking for Clinical Assessment, Rehabilitation, and Evaluation</title>
+<meta name="description" content="Eye-CARE 2027, the first Workshop on Eye Tracking for Clinical Assessment, Rehabilitation, and Evaluation, a hybrid half-day workshop at ETRA 2027 in Pamplona, Spain, 7–10 June 2027.">
+<!-- Kept out of search engines until ETRA confirms the workshop (15 Dec 2026). Delete this line to allow indexing. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eye-CARE 2027 · Workshop at ETRA 2027">
+<meta property="og:description" content="Eye-CARE 2027, the first Workshop on Eye Tracking for Clinical Assessment, Rehabilitation, and Evaluation, a hybrid half-day workshop at ETRA 2027 in Pamplona, Spain, 7–10 June 2027.">
+<meta name="theme-color" content="#FAF6EF">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<style>
+/* Editorial direction, borrowed from the way venture-firm sites present themselves (warm paper,
+   a quiet serif making one statement, small mono captions, hairlines that frame columns),
+   with none of any firm's name, marks, or proprietary fonts.
+   Type: Newsreader for headlines (regular weight only), IBM Plex Mono for captions and nav,
+   Atkinson Hyperlegible Next for reading text. 18px body; nothing below 16px.
+   Colour: cream paper, warm near-black, one ink-blue accent; the footer is the one solid block.
+   Motion: none. */
+:root{
+  --bg:#FAF6EF;
+  --bg-alt:#F3EDE2;
+  --text:#1B1917;
+  --text-2:#4A443E;
+  --line:#CFC6B8;
+  --line-soft:#E4DDD1;
+  --accent:#1F3A68;
+  --accent-hover:#162B4F;
+  --accent-tint:#E6EBF2;
+  --on-accent:#FAF6EF;
+  --serif:'Newsreader',Georgia,'Times New Roman',serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  --font:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --fs-small:1rem;
+  --fs-body:1.125rem;
+  --fs-h3:1.5rem;
+  --fs-h2:clamp(2rem,4.4vw,2.9rem);
+  --fs-h1:clamp(2.35rem,6.4vw,4.4rem);
+  --max:76rem;
+  --measure:66ch;
+  color-scheme:light;
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:var(--fs-body);line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;line-height:1.12;text-wrap:balance}
+p,ul,dl,dd{margin:0}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:var(--accent-hover);text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.label,.mono{font-family:var(--mono);font-size:var(--fs-small);font-weight:400;text-transform:uppercase;letter-spacing:.06em;line-height:1.4}
+.label{color:var(--text-2)}
+.muted{color:var(--text-2)}
+
+.skip{position:absolute;left:max(16px,env(safe-area-inset-left,0px));top:-100px;z-index:40;background:var(--text);color:var(--bg);padding:.75rem 1rem;font-family:var(--mono);text-decoration:none}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + 8px);color:var(--bg)}
+
+/* header: wordmark left, mono nav right, one hairline under it */
+.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
+.hdr .wrap{display:flex;align-items:center;gap:1.5rem;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--mono);font-weight:500;font-size:1.125rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text);text-decoration:none;white-space:nowrap;padding-block:1rem}
+.brand:hover{color:var(--text)}
+.nav{margin-left:auto;display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{display:block;font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.06em;color:var(--text-2);text-decoration:none;white-space:nowrap;padding:1rem .7rem;border-bottom:2px solid transparent;margin-bottom:-1px}
+.nav a:hover{color:var(--text)}
+.nav a[aria-current="true"]{color:var(--text);border-bottom-color:var(--accent)}
+@media (max-width:640px){.hdr .wrap{gap:.75rem}.nav a{padding-inline:.55rem}}
+
+/* hero: one centred statement, then the facts in a hairline-framed row */
+.hero .wrap{padding-block:clamp(3rem,8vw,5.5rem)}
+.hero > .wrap > .label{margin-bottom:2.5rem}
+.hero .label a{color:inherit}
+.hero h1{display:grid;gap:1.25rem;justify-items:start}
+.hero h1 .name{font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.12em;color:var(--accent)}
+.hero h1 .full{font-size:var(--fs-h1);letter-spacing:-.015em;line-height:1.08;max-width:14em}
+.lede{margin:2.25rem 0 0;max-width:40rem;color:var(--text-2)}
+.cta{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.75rem;margin-top:2.25rem}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1.4rem;font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:1px solid var(--accent);border-radius:999px}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.primary:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:var(--on-accent)}
+.btn.secondary{background:transparent;color:var(--accent)}
+.btn.secondary:hover{background:var(--accent-tint);color:var(--accent)}
+
+.glance{margin-top:clamp(3rem,7vw,4.5rem);text-align:left;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.glance h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.glance dl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.glance dl > div{padding:1.5rem 1.25rem 1.75rem;border-left:1px solid var(--line)}
+.glance dl > div:first-child{border-left:0;padding-left:0}
+.glance dt{font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.06em;color:var(--text-2);margin-bottom:.6rem}
+.glance dd{font-family:var(--serif);font-size:1.3rem;line-height:1.25}
+.cal-jump{display:inline-block;margin-top:.5rem;font-size:var(--fs-small);font-family:var(--font)}
+.glance dd span{display:block;font-family:var(--font);font-size:var(--fs-small);line-height:1.45;color:var(--text-2);margin-top:.5rem}
+@media (max-width:1000px){
+  .glance dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .glance dl > div{border-left:0;border-top:1px solid var(--line-soft);padding-inline:0 1.25rem}
+  .glance dl > div:nth-child(-n+2){border-top:0}
+  .glance dl > div:nth-child(even){border-left:1px solid var(--line);padding-left:1.25rem}
+}
+@media (max-width:520px){
+  .glance dl{grid-template-columns:minmax(0,1fr)}
+  .glance dl > div,.glance dl > div:nth-child(even){border-left:0;padding-left:0;border-top:1px solid var(--line-soft)}
+  .glance dl > div:first-child{border-top:0}
+}
+.status{margin:1.5rem 0 0;font-size:var(--fs-small);color:var(--text-2);max-width:var(--measure)}
+
+/* sections: mono caption with a short rule, serif headline, hairline between sections */
+.sec{scroll-margin-top:4.5rem}
+.sec > .wrap{padding-block:clamp(4rem,9vw,6.5rem);border-top:1px solid var(--line)}
+.hero + .sec > .wrap{border-top:0}
+.shead{margin-bottom:clamp(2.25rem,5vw,3.25rem);max-width:52rem}
+.shead .label{display:flex;align-items:center;gap:.75rem}
+.shead .label::before{content:"";width:2rem;height:1px;background:var(--text)}
+.shead h2{font-size:var(--fs-h2);letter-spacing:-.01em;margin-top:1rem}
+.shead p{margin-top:1.1rem;color:var(--text-2);max-width:var(--measure)}
+.prose{max-width:var(--measure);display:grid;gap:1.1rem}
+h3{font-size:var(--fs-h3)}
+
+/* call for papers: columns framed by vertical hairlines, each with a short tick on top */
+.kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem 0}
+.kind{position:relative;padding:1.4rem 1.5rem .25rem;border-left:1px solid var(--line)}
+.kind::before{content:"";position:absolute;left:-1px;top:0;width:2.5rem;height:1px;background:var(--text)}
+.kind h3{font-size:1.45rem;margin-bottom:.6rem}
+.kind p{color:var(--text-2)}
+@media (max-width:900px){.kinds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.kinds{grid-template-columns:minmax(0,1fr);gap:2rem}}
+.reqs{margin-top:clamp(3rem,6vw,4.5rem)}
+.reqs > div{display:grid;grid-template-columns:minmax(0,12rem) minmax(0,1fr);gap:.4rem 2rem;padding-block:1.15rem;border-top:1px solid var(--line)}
+.reqs > div:last-child{border-bottom:1px solid var(--line)}
+.reqs dt{font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.06em;color:var(--text-2);padding-top:.15rem}
+.reqs dd{max-width:var(--measure)}
+@media (max-width:640px){.reqs > div{grid-template-columns:minmax(0,1fr)}}
+
+/* topics: numbered rows */
+.topics{counter-reset:topic}
+.topic{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:.9rem 3rem;padding-block:2rem;border-top:1px solid var(--line);counter-increment:topic}
+.topic:last-child{border-bottom:1px solid var(--line)}
+.topic h3::before{content:counter(topic,decimal-leading-zero);display:block;font-family:var(--mono);font-size:var(--fs-small);letter-spacing:.06em;color:var(--accent);margin-bottom:.6rem}
+.topic ul{list-style:none;padding:0;columns:2;column-gap:2.5rem;color:var(--text-2)}
+.topic li{break-inside:avoid;padding-left:1.1rem;position:relative;margin-bottom:.55rem}
+.topic li::before{content:"";position:absolute;left:0;top:.78em;width:.45rem;height:1px;background:var(--text-2)}
+@media (max-width:1000px){.topic ul{columns:1}}
+@media (max-width:760px){.topic{grid-template-columns:minmax(0,1fr)}}
+
+/* about / format */
+.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,5rem)}
+@media (max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.aside{display:grid;gap:2.25rem;align-content:start}
+.aside > div{padding-left:1.5rem;border-left:1px solid var(--line);position:relative}
+.aside > div::before{content:"";position:absolute;left:-1px;top:0;width:2.5rem;height:1px;background:var(--text)}
+.aside h3{padding-top:1.1rem}
+.aside p{margin-top:.6rem;color:var(--text-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem;list-style:none;padding:0}
+.tags li{font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.04em;padding:.3rem .85rem;border:1px solid var(--line);border-radius:999px;color:var(--text-2)}
+
+.steps{list-style:none;padding:0;counter-reset:step}
+.steps li{display:grid;grid-template-columns:3.25rem minmax(0,1fr);gap:1rem;padding-block:1.5rem;border-top:1px solid var(--line);counter-increment:step}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(step,decimal-leading-zero);font-family:var(--mono);font-size:var(--fs-small);letter-spacing:.06em;color:var(--accent);padding-top:.45rem}
+.steps p{margin-top:.4rem;color:var(--text-2);max-width:var(--measure)}
+.steps-note{margin-top:1.5rem;color:var(--text-2);max-width:var(--measure)}
+
+/* organizers: portrait cards, no bios */
+.orgs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.5rem 1.5rem}
+@media (max-width:680px){.orgs{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1rem}}
+.photo{position:relative;aspect-ratio:4/5;background:var(--bg-alt);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;margin-bottom:1.1rem}
+.photo::before{content:attr(data-initials);font-family:var(--serif);font-size:clamp(2rem,4vw,2.75rem);color:var(--accent);letter-spacing:.02em}
+.photo:has(img)::before{content:none}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.org h3{font-size:clamp(1.35rem,2.4vw,1.6rem)}
+.org .role,.org .inst{font-size:var(--fs-small);color:var(--text-2);line-height:1.45}
+.org .role{margin-top:.45rem}
+.chairs{margin-top:clamp(3rem,6vw,4.5rem);padding-top:1.75rem;border-top:1px solid var(--line)}
+.chairs .label{margin-bottom:1.25rem}
+.org-sm{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:1.25rem;align-items:center;max-width:30rem}
+.org-sm .photo{margin:0}
+.org-sm .photo::before{font-size:1.75rem}
+.org-sm .name{font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.6rem);line-height:1.15}
+.org-sm .inst:empty{display:none}
+.pc{margin-top:clamp(3rem,6vw,4.5rem);padding:1.75rem 0 0;border-top:1px solid var(--line);max-width:48rem}
+.pc h3{font-size:var(--fs-h3)}
+.pc p{margin-top:.6rem;color:var(--text-2)}
+
+/* footer: the one solid block */
+footer{background:var(--accent);color:var(--on-accent)}
+footer .wrap{padding-top:clamp(3rem,7vw,4.5rem);padding-bottom:max(3.5rem,calc(env(safe-area-inset-bottom,0px) + 2rem));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:2rem 3rem}
+@media (max-width:820px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+footer p{font-size:var(--fs-small);max-width:var(--measure)}
+footer .fname{font-family:var(--mono);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:1.125rem}
+footer .fsub{margin-top:.75rem}
+.fcols{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem}
+@media (max-width:560px){.fcols{grid-template-columns:minmax(0,1fr)}}
+.flabel{font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.6rem}
+.contacts{list-style:none;padding:0;display:grid;gap:.35rem}
+.contacts a{font-size:var(--fs-small);word-break:break-all}
+.logos{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.logo-tile{display:flex;align-items:center;justify-content:center;height:4.75rem;background:var(--bg);padding:.6rem .85rem;border-radius:4px}
+.logo-tile img{display:block;height:auto}
+.logo-etra{width:4.9rem}
+footer a{color:var(--on-accent)}
+footer a:hover{color:var(--on-accent)}
+footer :focus-visible{outline-color:var(--on-accent)}
+
+/* organizer background: whole card opens a dialog */
+.org{position:relative}
+.org-btn{all:unset;cursor:pointer}
+.org-btn::after{content:"";position:absolute;inset:0}
+.org-btn:focus-visible{outline:none}
+.org:has(.org-btn:focus-visible){outline:3px solid var(--accent);outline-offset:6px}
+.org .more{margin-top:.8rem;font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.org:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.org:hover .photo{border-color:var(--text-2)}
+.bio-dlg{width:min(44rem,calc(100% - 32px));max-height:calc(100dvh - 32px);padding:0;border:1px solid var(--line);border-radius:0;background:var(--bg);color:var(--text)}
+.bio-dlg::backdrop{background:rgba(27,25,23,.5)}
+.dlg-in{position:relative;padding:clamp(1.25rem,4vw,2.25rem)}
+.dlg-close{position:absolute;top:clamp(.75rem,2.5vw,1.25rem);right:clamp(.75rem,2.5vw,1.25rem)}
+.dlg-close button{font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.06em;min-height:44px;padding:.4rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--text);cursor:pointer}
+.dlg-close button:hover{border-color:var(--text-2)}
+.dlg-head{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1.25rem;align-items:end;padding-right:6rem}
+.dlg-head .photo{margin:0}
+.dlg-head .photo::before{font-size:2rem}
+.dlg-head h2{font-size:clamp(1.6rem,4vw,2.1rem);margin-top:.4rem}
+.dlg-role{margin-top:.5rem;font-size:var(--fs-small);color:var(--text-2);line-height:1.45}
+.dlg-bio{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+.dlg-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1.25rem;font-size:var(--fs-small)}
+.dlg-links a{word-break:break-all}
+@media (max-width:520px){.dlg-head{grid-template-columns:5rem minmax(0,1fr);padding-right:0;padding-top:3rem}}
+
+/* key dates timeline: past, next, later; horizontal on wide screens, vertical on phones */
+.tl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:.55rem;height:1px;background:var(--line)}
+.tl li{position:relative;padding:2.1rem 1.25rem 0 0}
+.tl li::before{content:"";position:absolute;left:0;top:.1rem;width:.9rem;height:.9rem;border-radius:50%;background:var(--bg);border:1px solid var(--text-2);box-sizing:border-box}
+.tl li[data-date=""]::before{border-style:dashed}
+.tl li.is-past::before{background:var(--text-2)}
+.tl li.is-next::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-tint)}
+.tl-when{display:block;font-family:var(--serif);font-size:1.35rem;line-height:1.2}
+.tl li[data-date=""] .tl-when{color:var(--text-2);font-style:italic}
+.tl-what{display:block;margin-top:.4rem;font-size:var(--fs-small);color:var(--text-2);line-height:1.45}
+.tl-state{display:block;margin-top:.6rem;font-family:var(--mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.06em;color:var(--text-2)}
+.tl-state:empty{display:none}
+.tl li.is-next .tl-state{color:var(--accent)}
+.tl li.is-past .tl-when,.tl li.is-past .tl-what{color:var(--text-2)}
+@media (max-width:900px){
+  .tl{grid-template-columns:minmax(0,1fr)}
+  .tl::before{left:.45rem;right:auto;top:.5rem;bottom:.5rem;width:1px;height:auto}
+  .tl li{padding:0 0 1.75rem 2.25rem}
+  .tl li:last-child{padding-bottom:0}
+}
+.cal{margin-top:clamp(2.5rem,5vw,3.5rem);padding-top:1.5rem;border-top:1px solid var(--line)}
+.cal-links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
+.cal-note{margin-top:.9rem;font-size:var(--fs-small);color:var(--text-2)}
+
+/* call for papers: a pale blush band, dark text kept for long reading */
+.sec.band{background:#EAEEF4;--line:#C9D2DE}
+.sec.band > .wrap{border-top:0}
+.sec.band + .sec > .wrap{border-top:0}
+.glance dd .count{color:var(--accent);font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.glance dd .count:empty{display:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top">Eye-CARE 2027</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#dates">Dates</a>
+      <a href="#call">Call for papers</a>
+      <a href="#topics">Topics</a>
+      <a href="#about">About</a>
+      <a href="#format">Format</a>
+      <a href="#organizers">Organizers</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="label">Inaugural workshop &middot; <a href="https://etra.acm.org/2027/">ETRA 2027</a> &middot; Pamplona and online</p>
+    <h1>
+      <span class="name">Eye-CARE 2027</span>
+      <span class="full">Eye Tracking for Clinical Assessment, Rehabilitation, and Evaluation</span>
+    </h1>
+    <p class="lede">A hybrid half-day workshop for researchers, clinicians, healthcare professionals, and technology developers working to bring eye tracking into clinical assessment, rehabilitation, and the evaluation of health-related conditions and interventions.</p>
+    <div class="cta">
+      <a class="btn primary" href="#call">Call for papers</a>
+      <a class="btn secondary" href="#dates">Key dates</a>
+    </div>
+    <aside class="glance" aria-labelledby="glance-h">
+      <h2 id="glance-h">At a glance</h2>
+      <dl>
+        <div><dt>When</dt><dd>7&ndash;10 June 2027, during ETRA<span>Workshop day to be announced</span><span class="count" data-countdown="etra"></span><a class="cal-jump" href="#calendar">Add to calendar</a></dd></div>
+        <div><dt>Where</dt><dd>Pamplona, Spain, and online<span>Hybrid: present on site or remotely</span></dd></div>
+        <div><dt>Format</dt><dd>Half day<span>Keynote, then paper presentations</span></dd></div>
+        <div><dt>Submit</dt><dd>Up to 8 pages + 2 for references<span>ACM format, double column. Work in progress up to 4 pages</span></dd></div>
+        <div><dt>Deadline</dt><dd data-countdown="deadline">To be announced<span>Posted here once the workshop day is set</span></dd></div>
+      </dl>
+    </aside>
+    <p class="status">Eye-CARE 2027 is proposed as a workshop co-located with ETRA 2027. The workshop day, deadlines, and submission link will be posted here once confirmed.</p>
+  </div>
+</section>
+
+<section class="sec" id="dates" aria-labelledby="dates-h">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label">Key dates</p>
+      <h2 id="dates-h">From submission to workshop day</h2>
+      <p>All deadlines are Anywhere on Earth. Dates still marked &ldquo;to be announced&rdquo; will be posted here once the workshop day is set.</p>
+    </div>
+    <ol class="tl">
+      <li data-date="" data-key="submission"><span class="tl-when">To be announced</span><span class="tl-what">Paper submission deadline</span><span class="tl-state"></span></li>
+      <li data-date=""><span class="tl-when">To be announced</span><span class="tl-what">Notification of acceptance</span><span class="tl-state"></span></li>
+      <li data-date="2027-04-19"><span class="tl-when">19 Apr 2027</span><span class="tl-what">Camera-ready papers due, as set by ETRA for workshops</span><span class="tl-state"></span></li>
+      <li data-date="2027-06-07" data-end="2027-06-10"><span class="tl-when">7&ndash;10 Jun 2027</span><span class="tl-what">ETRA 2027 in Pamplona, with Eye-CARE on one of these days</span><span class="tl-state"></span></li>
+    </ol>
+    <div class="cal" id="calendar">
+      <p class="label">Add ETRA 2027 to your calendar</p>
+      <div class="cal-links">
+        <a class="btn secondary" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ETRA%202027%20%E2%80%94%20Eye-CARE%202027%20workshop%20(day%20TBA)&amp;dates=20270607/20270611&amp;location=Pamplona%2C%20Spain&amp;details=Eye-CARE%202027%20is%20held%20on%20one%20day%20of%20ETRA%202027.%20Details%3A%20https%3A%2F%2Fetra.acm.org%2F2027%2F" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn secondary" href="https://outlook.live.com/calendar/0/action/compose?subject=ETRA%202027%20%E2%80%94%20Eye-CARE%202027%20workshop%20(day%20TBA)&amp;startdt=2027-06-07&amp;enddt=2027-06-11&amp;allday=true&amp;location=Pamplona%2C%20Spain&amp;body=Eye-CARE%202027%20is%20held%20on%20one%20day%20of%20ETRA%202027.%20Details%3A%20https%3A%2F%2Fetra.acm.org%2F2027%2F" target="_blank" rel="noopener">Outlook</a>
+      </div>
+      <p class="cal-note">Covers all four ETRA days. Once the workshop day is set, these will add that day only.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec band" id="call" aria-labelledby="call-h">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label">Call for papers</p>
+      <h2 id="call-h">Submit finished work, early results, or a dataset</h2>
+      <p>Eye-CARE welcomes contributions at every stage, from established findings to early-stage clinical studies. Six kinds of submission are invited.</p>
+    </div>
+
+    <div class="kinds">
+      <div class="kind"><h3>Short papers</h3><p>Original research presenting new findings, methods, or applications.</p></div>
+      <div class="kind"><h3>Work in progress</h3><p>Ongoing projects, emerging ideas, and preliminary results.</p></div>
+      <div class="kind"><h3>Experimental reports</h3><p>Experimental studies, protocols, and empirical observations.</p></div>
+      <div class="kind"><h3>Methods papers</h3><p>New methods, algorithms, tools, and approaches for clinical eye tracking.</p></div>
+      <div class="kind"><h3>Datasets</h3><p>Clinical datasets, data-collection protocols, annotations, and benchmarks.</p></div>
+      <div class="kind"><h3>Preliminary clinical studies</h3><p>Early-stage clinical investigations, feasibility studies, and pilot evaluations.</p></div>
+    </div>
+
+    <dl class="reqs">
+      <div><dt>Length</dt><dd>Up to 8 pages of main content, double column, plus up to 2 pages of references. Work-in-progress papers up to 4 pages.</dd></div>
+      <div><dt>Format</dt><dd>ACM conference proceedings format, submitted through the workshop's submission system (link to follow).</dd></div>
+      <div><dt>Review</dt><dd>Eye-CARE runs its own review: one full cycle, with at least three reviewers for every submission.</dd></div>
+      <div><dt>Criteria</dt><dd>Relevance to the workshop, technical quality, clarity, and potential to advance eye tracking in clinical assessment and rehabilitation. Work that brings technical researchers and clinical practitioners together is especially welcome.</dd></div>
+      <div><dt>Proceedings</dt><dd>Accepted papers appear in the Eye-CARE workshop proceedings.</dd></div>
+      <div><dt>Deadlines</dt><dd>To be announced once the workshop day is set in the ETRA 2027 programme.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="topics" aria-labelledby="topics-h">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label">Topics of interest</p>
+      <h2 id="topics-h">Five areas, including but not limited to</h2>
+    </div>
+
+    <div class="topics">
+      <div class="topic">
+        <h3>Clinical assessment and diagnosis</h3>
+        <ul>
+          <li>Clinical screening, assessment, and diagnostic support</li>
+          <li>Eye movements as biomarkers of neurological and cognitive conditions</li>
+          <li>Visual, perceptual, and oculomotor impairments</li>
+          <li>Neurodevelopmental and neurodegenerative conditions</li>
+          <li>Attention, cognition, and information processing</li>
+          <li>Pediatric and geriatric clinical applications</li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Rehabilitation and assistive technologies</h3>
+        <ul>
+          <li>Visual and neurorehabilitation</li>
+          <li>Gaze-based rehabilitation and therapeutic interventions</li>
+          <li>Assistive and augmentative communication</li>
+          <li>Rehabilitation technologies for individuals with visual impairments</li>
+          <li>Stroke, traumatic brain injury, and neurological rehabilitation</li>
+          <li>Rehabilitation outcomes and treatment effectiveness</li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Methods, algorithms, and technologies</h3>
+        <ul>
+          <li>Eye-tracking methods for clinical environments</li>
+          <li>VR/XR-based clinical assessment and simulation</li>
+          <li>Calibration, validation, and data correction in clinical settings</li>
+          <li>Machine learning and AI for clinical eye tracking</li>
+          <li>Multimodal sensing and physiological data integration</li>
+          <li>Eye tracking in clinical training and education</li>
+          <li>Robustness and reliability of measurements</li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Clinical evaluation and experimental studies</h3>
+        <ul>
+          <li>Experimental protocols and clinical study designs</li>
+          <li>Feasibility and pilot studies</li>
+          <li>Reliability, validity, and reproducibility of measures</li>
+          <li>Longitudinal monitoring and assessment</li>
+          <li>Usability and accessibility of clinical systems</li>
+          <li>Evaluation of interventions and rehabilitation outcomes</li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Datasets, resources, and research infrastructure</h3>
+        <ul>
+          <li>Clinical eye-tracking datasets and benchmarks</li>
+          <li>Annotation tools and data-processing pipelines</li>
+          <li>Standardized protocols for clinical studies</li>
+          <li>Data quality, privacy, ethics, and responsible sharing</li>
+          <li>Open-source tools and reproducible research resources</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label">About</p>
+      <h2 id="about-h">Why a workshop on clinical eye tracking</h2>
+    </div>
+    <div class="cols">
+      <div class="prose">
+        <p>Eye tracking measures where and how people look, and through that, visual attention, cognitive processes, and behavior. Its potential extends beyond the laboratory: advances in eye-tracking technologies and computational methods are creating new opportunities for clinical assessment, rehabilitation, and the evaluation of health-related conditions and interventions.</p>
+        <p>Moving research into clinical practice raises questions that cut across disciplines. Researchers and technology developers have to consider not only what the hardware and algorithms can do, but also the needs of clinical populations, healthcare professionals, and rehabilitation settings. Reliability, validation, usability, accessibility, data quality, and the interpretation of eye movements matter more once eye tracking is used to support clinical assessment or to evaluate an intervention.</p>
+        <p>Eye-CARE is a forum for presenting emerging research, working through methodological and practical challenges, and building the collaborations needed to translate eye-tracking research into clinical practice.</p>
+      </div>
+      <div class="aside">
+        <div>
+          <h3>Relevance to ETRA</h3>
+          <p>The workshop brings the methods developed by the ETRA community into dialogue with clinical and rehabilitation needs. It is aimed at attendees working on eye-tracking methods, computational analysis, machine learning, multimodal sensing, accessibility, and human-centered applications, and at researchers and practitioners in healthcare.</p>
+        </div>
+        <div>
+          <h3>Keywords</h3>
+          <ul class="tags">
+            <li>eye tracking</li>
+            <li>clinical assessment</li>
+            <li>rehabilitation</li>
+            <li>assistive technology</li>
+            <li>healthcare</li>
+            <li>visual impairment</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="format" aria-labelledby="format-h">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label">Format</p>
+      <h2 id="format-h">A hybrid half day, built for discussion</h2>
+    </div>
+    <div class="cols">
+      <div>
+        <ol class="steps">
+          <li><div><h3>Keynote address</h3><p>An invited talk opens the workshop.</p></div></li>
+          <li><div><h3>Paper presentations</h3><p>Authors of accepted papers present their work, from mature findings to early clinical investigations.</p></div></li>
+        </ol>
+        <p class="steps-note">Throughout, the organizers aim to keep the workshop interactive, so that attendees discuss open challenges and researchers from different backgrounds can form collaborations.</p>
+      </div>
+      <div class="aside">
+        <div>
+          <h3>Outcomes</h3>
+          <p>The peer-reviewed papers, published in the Eye-CARE proceedings, and the exchange around them: shared understanding of open problems, and the models, processes, and tools needed to support and assess eye tracking in clinical settings.</p>
+        </div>
+        <div>
+          <h3>Who should attend</h3>
+          <p>Researchers and developers working on eye-tracking methods; clinicians, healthcare professionals, and rehabilitation specialists; and anyone building assistive technology for clinical populations.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="organizers" aria-labelledby="org-h">
+  <div class="wrap">
+    <div class="shead">
+      <p class="label">Organizers</p>
+      <h2 id="org-h">Organizing committee</h2>
+    </div>
+    <div class="orgs">
+      <article class="org">
+        <div class="photo" data-initials="NA"><img src="img/al-madi.jpg" alt="Portrait of Naser Al Madi" width="384" height="480" loading="lazy"></div>
+        <h3><button class="org-btn" type="button" data-dialog="bio-al-madi" aria-haspopup="dialog">Naser Al Madi</button></h3>
+        <p class="role">Associate Professor of Computer Science</p>
+        <p class="inst">Colby College, USA</p>
+        <p class="more" aria-hidden="true">Background +</p>
+      </article>
+      <article class="org">
+        <div class="photo" data-initials="AC"><img src="img/chetouani.jpg" alt="Portrait of Aladine Chetouani" width="161" height="201" loading="lazy"></div>
+        <h3><button class="org-btn" type="button" data-dialog="bio-chetouani" aria-haspopup="dialog">Aladine Chetouani</button></h3>
+        <p class="role">Full Professor, L2TI Laboratory</p>
+        <p class="inst">Universit&eacute; Sorbonne Paris Nord, France</p>
+        <p class="more" aria-hidden="true">Background +</p>
+      </article>
+      <article class="org">
+        <div class="photo" data-initials="UB"><img src="img/bagci.jpg" alt="Portrait of Ula&#351; Ba&#287;c&#305;" width="640" height="800" loading="lazy"></div>
+        <h3><button class="org-btn" type="button" data-dialog="bio-bagci" aria-haspopup="dialog">Ula&#351; Ba&#287;c&#305;</button></h3>
+        <p class="role">Associate Professor of Radiology</p>
+        <p class="inst">Northwestern University, USA</p>
+        <p class="more" aria-hidden="true">Background +</p>
+      </article>
+      <article class="org">
+        <div class="photo" data-initials="LM"><img src="img/merabet.jpg" alt="Portrait of Lotfi Merabet" width="300" height="375" loading="lazy"></div>
+        <h3><button class="org-btn" type="button" data-dialog="bio-merabet" aria-haspopup="dialog">Lotfi Merabet</button></h3>
+        <p class="role">Professor of Ophthalmology</p>
+        <p class="inst">Harvard Medical School and Massachusetts Eye and Ear, USA</p>
+        <p class="more" aria-hidden="true">Background +</p>
+      </article>
+    </div>
+
+    <div class="pc">
+      <h3>Program committee</h3>
+      <p>The committee is being assembled from researchers who use eye tracking in clinical assessment, rehabilitation, training, and evaluation. Members will be listed here once invitations are confirmed.</p>
+    </div>
+
+    <div class="chairs">
+      <h3 class="label">Web and publicity chair</h3>
+      <article class="org org-sm">
+        <div class="photo" data-initials="AA"><img src="img/abuamar.jpg" alt="Portrait of Anas Abuamar" width="360" height="450" loading="lazy"></div>
+        <div>
+          <p class="name">Anas Abuamar</p>
+          <p class="inst">Colby College, USA</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog class="bio-dlg" id="bio-al-madi" aria-labelledby="bio-al-madi-h">
+  <div class="dlg-in">
+    <form method="dialog" class="dlg-close"><button type="submit">Close</button></form>
+    <div class="dlg-head">
+      <div class="photo" data-initials="NA"><img src="img/al-madi.jpg" alt="Portrait of Naser Al Madi" width="384" height="480" loading="lazy"></div>
+      <div>
+        <p class="label">Organizer</p>
+        <h2 id="bio-al-madi-h">Naser Al Madi</h2>
+        <p class="dlg-role">Associate Professor of Computer Science<br>Colby College, Waterville, Maine, USA</p>
+      </div>
+    </div>
+    <p class="dlg-bio">Works on eye tracking in reading and rehabilitation, and on methods for extracting and processing data from messy, naturalistic, and clinical recordings. Spent a year at Harvard University as a visiting research scholar at the School of Engineering and Applied Sciences and the Schepens Eye Research Institute, contributing to projects in human&ndash;computer interaction and eye tracking in clinical rehabilitation. PhD, Kent State University, 2020. Reviewer and program committee member for venues including BRM, JEMR, ETRA, ASE, EMSE, FSE, and SIGCSE.</p>
+    <p class="dlg-links"><a href="https://www.cs.colby.edu/nsalmadi/">Personal website</a> <a href="mailto:nsalmadi@colby.edu">nsalmadi@colby.edu</a></p>
+  </div>
+</dialog>
+<dialog class="bio-dlg" id="bio-chetouani" aria-labelledby="bio-chetouani-h">
+  <div class="dlg-in">
+    <form method="dialog" class="dlg-close"><button type="submit">Close</button></form>
+    <div class="dlg-head">
+      <div class="photo" data-initials="AC"><img src="img/chetouani.jpg" alt="Portrait of Aladine Chetouani" width="161" height="201" loading="lazy"></div>
+      <div>
+        <p class="label">Organizer</p>
+        <h2 id="bio-chetouani-h">Aladine Chetouani</h2>
+        <p class="dlg-role">Full Professor, L2TI Laboratory<br>Universit&eacute; Sorbonne Paris Nord, Villetaneuse, France</p>
+      </div>
+    </div>
+    <p class="dlg-bio">Works on image quality assessment, perceptual analysis, visual attention, and deep learning for 2D, stereo, and 3D content. PhD in Image Processing, University of Paris 13, 2010; Habilitation, University of Orl&eacute;ans, 2020. Author of more than 100 peer-reviewed publications, has supervised over 20 PhD and master&rsquo;s students, and is a member of the IEEE Signal Processing Society's Multimedia Signal Processing Technical Committee.</p>
+    <p class="dlg-links"><a href="mailto:aladine.chetouani@univ-paris13.fr">aladine.chetouani@univ-paris13.fr</a></p>
+  </div>
+</dialog>
+<dialog class="bio-dlg" id="bio-bagci" aria-labelledby="bio-bagci-h">
+  <div class="dlg-in">
+    <form method="dialog" class="dlg-close"><button type="submit">Close</button></form>
+    <div class="dlg-head">
+      <div class="photo" data-initials="UB"><img src="img/bagci.jpg" alt="Portrait of Ula&#351; Ba&#287;c&#305;" width="640" height="800" loading="lazy"></div>
+      <div>
+        <p class="label">Organizer</p>
+        <h2 id="bio-bagci-h">Ula&#351; Ba&#287;c&#305;</h2>
+        <p class="dlg-role">Associate Professor of Radiology<br>Northwestern University, Chicago, Illinois, USA</p>
+      </div>
+    </div>
+    <p class="dlg-bio">Courtesy appointments in Biomedical Engineering and in Electrical and Computer Engineering. Works on artificial intelligence and machine learning for biomedical and clinical imaging. Author of more than 400 peer-reviewed publications, formerly a staff scientist and laboratory co-manager at the National Institutes of Health (NIH), principal investigator on three NIH R01 grants, holder of an NIH U01 grant, and a member of the steering committee of the NIH Artificial Intelligence Resource (AIR). Area chair for MICCAI and associate editor for IEEE Transactions on Medical Imaging, Medical Physics, and Medical Image Analysis.</p>
+    <p class="dlg-links"><a href="https://bagcilab.com/people/ulas-bagci-phd">Machine and Hybrid Intelligence Lab</a> <a href="mailto:ulas.bagci@northwestern.edu">ulas.bagci@northwestern.edu</a></p>
+  </div>
+</dialog>
+<dialog class="bio-dlg" id="bio-merabet" aria-labelledby="bio-merabet-h">
+  <div class="dlg-in">
+    <form method="dialog" class="dlg-close"><button type="submit">Close</button></form>
+    <div class="dlg-head">
+      <div class="photo" data-initials="LM"><img src="img/merabet.jpg" alt="Portrait of Lotfi Merabet" width="300" height="375" loading="lazy"></div>
+      <div>
+        <p class="label">Organizer</p>
+        <h2 id="bio-merabet-h">Lotfi Merabet</h2>
+        <p class="dlg-role">Professor of Ophthalmology, Harvard Medical School<br>Frederick and Thaddeus Jakobiec Endowed Chair in Ophthalmology, Massachusetts Eye and Ear, Boston, Massachusetts, USA</p>
+      </div>
+    </div>
+    <p class="dlg-bio">Directs the Laboratory for Visual Neuroplasticity and co-directs the Center of Excellence for Mobility Enhancement and Vision Rehabilitation. Studies how the brain adapts to ocular and brain-based visual impairments, especially blindness and cerebral visual impairment (CVI), using eye tracking, virtual reality, behavioral assessment, and neuroimaging. Works to advance assistive technologies and improve outcomes for individuals with visual impairments, particularly children.</p>
+    <p class="dlg-links"><a href="https://merabetlab.meei.harvard.edu/">Laboratory for Visual Neuroplasticity</a></p>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="fname">Eye-CARE 2027</p>
+      <p class="fsub">The First Workshop on Eye Tracking for Clinical Assessment, Rehabilitation, and Evaluation.</p>
+    </div>
+    <div class="fcols">
+      <div>
+        <p class="flabel">Co-located with</p>
+        <div class="logos">
+          <a class="logo-tile" href="https://etra.acm.org/2027/"><img class="logo-etra" src="img/etra2027-logo.png" width="512" height="359" alt="ETRA 2027"></a>
+        </div>
+        <p><a href="https://etra.acm.org/2027/">ETRA 2027</a>, the ACM Symposium on Eye Tracking Research &amp; Applications, 7&ndash;10 June 2027, Pamplona, Spain.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* Mark the nav link for the section in view. No motion, only state. */
+  var links=[].slice.call(document.querySelectorAll('.nav a'));
+  var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+  function mark(){
+    var y=window.scrollY||document.documentElement.scrollTop, probe=y+window.innerHeight*0.3, cur=-1;
+    secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top+y<=probe)cur=i});
+    links.forEach(function(a,i){if(i===cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+  }
+  addEventListener('scroll',mark,{passive:true});
+  addEventListener('resize',mark);
+  mark();
+
+  /* Organizer cards open their background dialog; native dialog handles Esc and focus return. */
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.org-btn');
+    if(b){var d=document.getElementById(b.getAttribute('data-dialog'));if(d&&d.showModal)d.showModal();return}
+    if(e.target.classList&&e.target.classList.contains('bio-dlg'))e.target.close();   /* click on backdrop */
+  });
+  /* Key dates: mark what has passed and what is next, from today's date. Deadline countdown
+     in "At a glance" switches on once the submission row gets a real date. */
+  var etraEl=document.querySelector('[data-countdown="etra"]');
+  var DAY=864e5, today=new Date(); today.setHours(0,0,0,0);
+  function parse(v){if(!v)return null;var p=v.split('-');return new Date(+p[0],p[1]-1,+p[2])}
+  function inDays(n){return n===0?'Today':n===1?'Tomorrow':'In '+n+' days'}
+  var rows=[].slice.call(document.querySelectorAll('.tl li')), nextSet=false;
+  rows.forEach(function(li){
+    var d=parse(li.getAttribute('data-date')), end=parse(li.getAttribute('data-end'))||d, st=li.querySelector('.tl-state');
+    if(d&&end<today){li.classList.add('is-past');st.textContent='Done';return}
+    if(nextSet)return;
+    nextSet=true;li.classList.add('is-next');
+    if(!d)st.textContent='Next \u00b7 date to come';
+    else if(d<=today)st.textContent='Happening now';
+    else st.textContent='Next \u00b7 '+inDays(Math.round((d-today)/DAY));
+  });
+  if(etraEl){var e0=new Date(2027,5,7),e1=new Date(2027,5,10),k=Math.round((e0-today)/DAY);etraEl.textContent=k>1?k+' days to go':k===1?'Starts tomorrow':today<=e1?'Happening now':''}
+  var subRow=document.querySelector('.tl li[data-key="submission"]'), dl=document.querySelector('[data-countdown="deadline"]'), sub=subRow&&parse(subRow.getAttribute('data-date'));
+  if(dl&&sub){var n=Math.round((sub-today)/DAY);if(n>=0)dl.innerHTML=subRow.querySelector('.tl-when').innerHTML+'<span>'+(n===0?'Due today':n+(n===1?' day':' days')+' left')+'</span>'}
+})();
+</script>
+</body>
+</html>
