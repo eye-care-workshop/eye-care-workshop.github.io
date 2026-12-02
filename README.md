@@ -2,7 +2,7 @@
 
 Website for **Eye-CARE 2027**, the first Workshop on Eye Tracking for Clinical Assessment, Rehabilitation, and Evaluation, proposed as a hybrid half-day workshop co-located with [ETRA 2027](https://etra.acm.org/2027/) (7–10 June 2027, Pamplona, Spain).
 
-The whole site is one static page, `index.html`, plus the images in `img/`. There is no build step. It is served with GitHub Pages.
+The whole site is one static page, `index.html`, plus the images in `img/`. There is no build step. It is served with GitHub Pages at **https://eye-care-workshop.github.io/**.
 
 ## Updating
 
